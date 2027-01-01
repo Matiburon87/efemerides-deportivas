@@ -1,8 +1,62 @@
 {
-  "fecha": "2026-12-31",
-  "fecha_formateada": "31 de diciembre de 2026",
-  "resumen": "Efemérides deportivas argentinas del 31 de diciembre de 2026",
-  "necesita_actualizacion": true,
-  "deportes": {},
-  "total_items": 0
+  "fecha": "2027-01-01",
+  "fecha_formateada": "1 de enero de 2027",
+  "resumen": "Año Nuevo. Día de inauguración de la era moderna del deporte argentino.",
+  "necesita_actualizacion": false,
+  "deportes": {
+    "futbol": {
+      "icono": "⚽",
+      "nombre": "Fútbol Argentino",
+      "nacimientos": [
+        {
+          "nombre": "Nicolás Tagliafico",
+          "ano": 1992,
+          "detalle": "Defensa izquierdo, jugó en Barcelona, Sevilla y el Arsenal. Hoy en el Arsenal de Londres.",
+          "equipo": "Arsenal"
+        },
+        {
+          "nombre": "Nicolás Fernández",
+          "ano": 1992,
+          "detalle": "Volante ofensivo, debutó en Lanús y luego pasó por River, Cruzeiro y Fenerbahçe.",
+          "equipo": "Lanús / River"
+        }
+      ],
+      "fallecimientos": [],
+      "hechos": [
+        {
+          "evento": "1915 — Fundación del Club Atlético Tigre",
+          "detalle": "Nacido en el barrio de Tigre, es uno de los clubes más antiguos del Gran Buenos Aires.",
+          "importancia": "medio"
+        },
+        {
+          "evento": "1920 — Primer encuentro oficial de la Selección Argentina",
+          "detalle": "Argentina se enfrentó a Uruguay en el primer partido oficial de la selección nacional.",
+          "importancia": "alto"
+        }
+      ],
+      "total_items": 4
+    },
+    "basquet": {
+      "icono": "🏀",
+      "nombre": "Basketball Argentino",
+      "nacimientos": [
+        {
+          "nombre": "Luis Scola",
+          "ano": 1985,
+          "detalle": "Ala-pívot, legendario en el PBA y la NBA. Campeón olímpico 2004, doble MVP del torneo.",
+          "equipo": "Regatas Corrientes / RED"
+        },
+        {
+          "nombre": "Andrés Nocioni",
+          "ano": 1979,
+          "detalle": "Ala-pívot argentino, campeón olímpico 2004, jugador ídolo del FAIT.",
+          "equipo": "Regatas Corrientes"
+        }
+      ],
+      "fallecimientos": [],
+      "hechos": [],
+      "total_items": 2
+    }
+  },
+  "total_items": 6
 }
